@@ -11,8 +11,10 @@ on product experiments and user retention as a data scientist at Dream11.
 
 ### Research
 
-- [Matrix completion](https://arxiv.org/abs/2609.38141) · How can we estimate missing entries when several datasets overlap only in part?
-- [Signal detection](https://arxiv.org/abs/2510.08541) · How does the ability to detect a signal change when some measurements are noisier than others?
-- [Treatment sequences](https://doi.org/10.1080/10618600.2023.2257258) · Can a mixture of Markov chains identify patterns in patients’ treatment histories?
+- [Matrix completion](https://arxiv.org/abs/2609.38141) · We used overlaps between datasets to estimate missing entries. In a simulation with 21 sources, our method reduced relative error by 59% compared with tree-based alignment.
+- [Signal detection](https://arxiv.org/abs/2510.08541) · We compared three spectral algorithms on simulated 12,000 × 12,000 matrices with uneven noise.
+- [Treatment sequences](https://doi.org/10.1080/10618600.2023.2257258) · We used a mixture of Markov chains to identify three treatment patterns among 822 patients with multiple sclerosis.
+
+I’m open to interviews now for full-time roles starting in 2027. My interests include quantitative research, data science and predictive modeling for insurance and healthcare.
 
 [Website](https://debsurya-de.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=wewbBVgAAAAJ) · [LinkedIn](https://www.linkedin.com/in/rush21/) · [Email](mailto:dde4@jhu.edu)
